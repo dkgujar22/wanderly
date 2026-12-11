@@ -9,7 +9,7 @@ const Navbar = () => {
         <div className='mx-auto max-w-7xl px-4 sm:px-6 lg:px-8'>
             <div className='flex h-16 items-center justify-between'>
                 {/* logo */}
-                <a href="" className='flex gap-2 '>
+                <a href="#" className='flex gap-2 '>
                     <div className='flex h-10 w-10 font-bold items-center justify-center rounded-2xl  bg-blue-700 text-white shadow-2xl shadow-blue-300'>W</div>
                     <span className='text-xl font-bold flex items-center'>Wanderly</span>
                 </a>

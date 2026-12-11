@@ -14,8 +14,12 @@ function App() {
 
   return (
     <>
+     
       <Navbar/>
-      <Hero/>
+      <section id='/'>
+         <Hero/>
+      </section>
+      
       <section id='destinations' className='pt-5'>
             <Destinations/>  
       </section>
