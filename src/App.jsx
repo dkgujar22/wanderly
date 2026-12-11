@@ -16,7 +16,7 @@ function App() {
     <>
      
       <Navbar/>
-      <section id='/'>
+      <section id='#'>
          <Hero/>
       </section>
       
